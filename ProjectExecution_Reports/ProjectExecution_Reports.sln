@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.38010.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F14B399A-7131-4C87-9E4B-1186C45EF12D}") = "ProjectExecution_Reports", "ProjectExecution_Reports.rptproj", "{021B9353-914A-206E-B2B4-C3FA8EFF7C05}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		DebugLocal|Default = DebugLocal|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{021B9353-914A-206E-B2B4-C3FA8EFF7C05}.Debug|Default.ActiveCfg = Debug
+		{021B9353-914A-206E-B2B4-C3FA8EFF7C05}.Debug|Default.Build.0 = Debug
+		{021B9353-914A-206E-B2B4-C3FA8EFF7C05}.Debug|Default.Deploy.0 = Debug
+		{021B9353-914A-206E-B2B4-C3FA8EFF7C05}.DebugLocal|Default.ActiveCfg = DebugLocal
+		{021B9353-914A-206E-B2B4-C3FA8EFF7C05}.DebugLocal|Default.Build.0 = DebugLocal
+		{021B9353-914A-206E-B2B4-C3FA8EFF7C05}.Release|Default.ActiveCfg = Release
+		{021B9353-914A-206E-B2B4-C3FA8EFF7C05}.Release|Default.Build.0 = Release
+		{021B9353-914A-206E-B2B4-C3FA8EFF7C05}.Release|Default.Deploy.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {266A66D6-96F0-4FAA-B299-F71D50AB30BD}
+	EndGlobalSection
+EndGlobal

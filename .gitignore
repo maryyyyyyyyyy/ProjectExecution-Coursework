@@ -1,0 +1,16 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.bak
+*.abf
+*.ispac
+*.rdl.data
+*.rsuser
+*.xlsx
+.~lock.*
+*.rdl.data
+*.rsuser
+*.xlsx
+.~lock.*

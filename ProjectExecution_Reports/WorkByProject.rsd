@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SharedDataSet xmlns="http://schemas.microsoft.com/sqlserver/reporting/2010/01/shareddatasetdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <DataSet Name="DataSet1">
+    <Query>
+      <DataSourceReference>ProjectExecutionDW</DataSourceReference>
+      <DataSetParameters>
+        <DataSetParameter Name="@ReportYear">
+          <ReadOnly>false</ReadOnly>
+          <Nullable>false</Nullable>
+          <OmitFromQuery>false</OmitFromQuery>
+          <rd:DbType>Object</rd:DbType>
+        </DataSetParameter>
+      </DataSetParameters>
+      <CommandText>SELECT p.CategoryName, p.ProjectName, COUNT_BIG(*) AS WorkReportCount, SUM(f.HoursWorked) AS TotalHours FROM dbo.FactWorkReport AS f INNER JOIN dbo.DimProject AS p ON p.ProjectKey = f.ProjectKey WHERE f.WorkDateKey &gt;= @ReportYear * 10000 + 101 AND f.WorkDateKey &lt; (@ReportYear + 1) * 10000 + 101 GROUP BY p.ProjectKey, p.CategoryName, p.ProjectName ORDER BY TotalHours DESC, p.ProjectName, p.ProjectKey;</CommandText>
+    </Query>
+    <Fields>
+      <Field Name="CategoryName">
+        <DataField>CategoryName</DataField>
+        <rd:TypeName>System.String</rd:TypeName>
+      </Field>
+      <Field Name="ProjectName">
+        <DataField>ProjectName</DataField>
+        <rd:TypeName>System.String</rd:TypeName>
+      </Field>
+      <Field Name="WorkReportCount">
+        <DataField>WorkReportCount</DataField>
+        <rd:TypeName>System.Int64</rd:TypeName>
+      </Field>
+      <Field Name="TotalHours">
+        <DataField>TotalHours</DataField>
+        <rd:TypeName>System.Decimal</rd:TypeName>
+      </Field>
+    </Fields>
+  </DataSet>
+</SharedDataSet>
